@@ -48,7 +48,11 @@ The sequence is organized by version. Each original export has its own detailed 
 
 ## Observed results
 
-V01’s saved best split is `Title == "mr"`, with gain 0.071335 and leaf estimates around 0.156673 and 0.697861. V04 learns different missing directions at selected Fare and Age nodes. V05 stores five residual trees and produces a submission preview. The notebook outputs do not establish an independent leaderboard score.
+V01’s saved best split is `Title == "mr"`, with gain 0.071335 and leaf estimates around 0.156673 and 0.697861.
+
+In V04, the training set has no missing `Fare` values. At 26.26875, both directions give the same gain, so the first direction checked (left) wins the tie. The training set has 177 missing `Age` values. At the 32.5 split, the tree routes missing ages to the right.
+
+V05 stores five residual trees and produces a submission preview. The notebook outputs do not establish an independent leaderboard score.
 
 ## Getting started
 
@@ -124,7 +128,7 @@ The original five-version roadmap concludes at V05 with a simple residual-tree b
 
 ## License
 
-The original GitHub repository declares the MIT License. Refer to its existing license text for the repository’s terms. Third-party datasets, models and other dependencies remain subject to their own terms.
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
 
 ## Author
 
